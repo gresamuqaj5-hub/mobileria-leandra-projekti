@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shërbimet: dizajn 3D, prodhim, montim dhe mirëmbajtje." />
+  <meta name="author" content="Mobileria Leandra" />
+  <title>Shërbimet — Mobileria Leandra</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪑</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR (menyja kryesore) ================= -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Menyja kryesore">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">MOBILERIA LEANDRA</a>
+        <button class="hamburger" id="hamburger" aria-label="Hap menynë">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Ballina</a></li>
+          <li class="has-dropdown">
+            <a href="produktet.html" class="nav-link dropdown-toggle">Produktet <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="produktet.html">Të gjitha produktet</a></li>
+              <li><a href="kuzhinat.html">Kuzhinat</a></li>
+              <li><a href="dhomat-gjumit.html">Dhomat e gjumit</a></li>
+              <li><a href="dhoma-ndenjes.html">Dhoma ndenjes &amp; interier</a></li>
+            </ul>
+          </li>
+          <li><a href="projektet.html" class="nav-link">Projektet</a></li>
+          <li><a href="sherbimet.html" class="nav-link">Shërbimet</a></li>
+          <li><a href="rrethnesh.html" class="nav-link">Rreth nesh</a></li>
+          <li class="has-dropdown">
+            <a href="faq.html" class="nav-link dropdown-toggle">Më shumë <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="kalkulatori.html">Kalkulatori i çmimit</a></li>
+              <li><a href="faq.html">Pyetjet e shpeshta</a></li>
+              <li><a href="favoritet.html">Favoritet e mia</a></li>
+            </ul>
+          </li>
+          <li><a href="kontakti.html" class="nav-link">Kontakti</a></li>
+          <li><a href="dokumentacioni.html" class="nav-link nav-doc">Dokumentacioni</a></li>
+          <li><a href="favoritet.html" class="nav-link nav-fav" title="Favoritet" aria-label="Favoritet">♥<span class="fav-count">0</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero small">
+      <div class="page-hero-bg" style="background-image: url('img/projekt-kuzhina-3d.jpg')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="section-tag centered">Çka bëjmë</div>
+        <h1 class="page-hero-title">Shërbimet</h1>
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Ballina</a></li>
+            <li aria-current="page">Shërbimet</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <section class="seksion">
+      <div class="container">
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-dizajn">Dizajn 3D</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-prodhim">Prodhim</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-montim">Montim</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-servis">Servis</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-dizajn" role="tabpanel">
+          <img src="img/projekt-dhoma-gjumi-3d.jpg" alt="Dizajn 3D" loading="lazy" />
+          <div>
+            <h3>Dizajn dhe vizualizim 3D</h3>
+            <p>Pas matjeve, dizajnerët tanë përgatisin planin teknik dhe pamjen 3D të mobiljeve, që ta shihni rezultatin para prodhimit.</p>
+            <ul><li>Matje falas në shtëpinë tuaj</li><li>Plan teknik me përmasa</li><li>Ndryshime deri në aprovim</li></ul>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-prodhim" role="tabpanel">
+          <img src="img/punetoria.jpg" alt="Punëtoria" loading="lazy" />
+          <div>
+            <h3>Prodhim në punëtorinë tonë</h3>
+            <p>Çdo element prodhohet në punëtorinë tonë në Suharekë me makineri moderne prerjeje dhe kantimi.</p>
+            <ul><li>Materiale të certifikuara</li><li>Prerje precize me CNC</li><li>Kontroll i cilësisë për çdo pjesë</li></ul>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-montim" role="tabpanel">
+          <img src="img/kuzhina-bardhe.jpg" alt="Montim" loading="lazy" />
+          <div>
+            <h3>Transport dhe montim</h3>
+            <p>Ekipi ynë i transporton dhe i monton mobiljet, duke e lënë hapësirën të pastër dhe gati për përdorim.</p>
+            <ul><li>Transport me automjetet tona</li><li>Montim falas në Kosovë</li><li>Lidhja e elektroshtëpiakeve</li></ul>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-servis" role="tabpanel">
+          <img src="img/garderobe-gri.jpg" alt="Servis" loading="lazy" />
+          <div>
+            <h3>Garanci dhe servis</h3>
+            <p>Të gjitha punët kanë garanci 5-vjeçare. Për çdo rregullim pas montimit, mjafton të na telefononi.</p>
+            <ul><li>Garanci 5 vjet</li><li>Rregullim i dyerve dhe menteshave</li><li>Ndërrim i pjesëve</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seksion alt">
+      <div class="container">
+        <div class="section-tag centered">Krahasim</div>
+        <h2 class="section-title centered">Paketat e shërbimit</h2>
+        <div class="divider centered"></div>
+        <div class="tabela-wrap">
+          <table class="tabela">
+            <caption>Të gjitha paketat përfshijnë konsultim falas.</caption>
+            <thead>
+              <tr><th scope="col">Shërbimi</th><th scope="col">Standard</th><th scope="col">Komfort</th><th scope="col">Premium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Matje në shtëpi</th><td class="po">✓</td><td class="po">✓</td><td class="po">✓</td></tr>
+              <tr><th scope="row">Plan teknik</th><td class="po">✓</td><td class="po">✓</td><td class="po">✓</td></tr>
+              <tr><th scope="row">Vizualizim 3D</th><td class="jo">—</td><td class="po">✓</td><td class="po">✓</td></tr>
+              <tr><th scope="row">Ndriçim LED</th><td class="jo">—</td><td class="jo">—</td><td class="po">✓</td></tr>
+              <tr><th scope="row">Montim falas</th><td class="po">✓</td><td class="po">✓</td><td class="po">✓</td></tr>
+              <tr><th scope="row">Garancia</th><td>2 vjet</td><td>5 vjet</td><td>5 vjet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="seksion">
+      <div class="container">
+        <div class="section-tag centered">Si punojmë</div>
+        <h2 class="section-title centered">Procesi në 5 hapa</h2>
+        <div class="divider centered"></div>
+        <div class="timeline">
+          <div class="tl-item reveal" data-hapi="1"><time>Dita 1</time><h3>Konsultimi</h3><p>Flasim për idetë, stilin dhe buxhetin tuaj.</p></div>
+          <div class="tl-item reveal" data-hapi="2"><time>Dita 2–3</time><h3>Matjet</h3><p>Vijmë në vend dhe marrim matjet e sakta.</p></div>
+          <div class="tl-item reveal" data-hapi="3"><time>Java 1</time><h3>Dizajni 3D</h3><p>Përgatisim planin dhe e aprovoni bashkë me ne.</p></div>
+          <div class="tl-item reveal" data-hapi="4"><time>Java 2–4</time><h3>Prodhimi</h3><p>Mobiljet prodhohen në punëtorinë tonë.</p></div>
+          <div class="tl-item reveal" data-hapi="5"><time>Java 5</time><h3>Montimi</h3><p>Montojmë dhe ju dorëzojmë hapësirën gati.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-new">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">MOBILERIA LEANDRA</span>
+        <p>Dizajnuar për jetën, ndërtuar për të zgjatur. Mobilje cilësore për çdo hapësirë jetese.</p>
+        <form class="newsletter-form" novalidate>
+          <label for="nl-sherbimet" class="sr-only">Email për lajme</label>
+          <input type="email" id="nl-sherbimet" class="fusha" placeholder="Email-i juaj për ofertat" />
+          <button type="submit">→</button>
+        </form>
+        <div class="footer-social" style="margin-top:18px">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="WhatsApp">wp</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Faqet</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="produktet.html">Produktet</a></li>
+          <li><a href="projektet.html">Projektet</a></li>
+          <li><a href="sherbimet.html">Shërbimet</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="dokumentacioni.html">Dokumentacioni</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ndihmë</h4>
+        <ul class="footer-links">
+          <li><a href="kalkulatori.html">Kalkulatori i çmimit</a></li>
+          <li><a href="faq.html">Pyetjet e shpeshta</a></li>
+          <li><a href="favoritet.html">Favoritet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakti</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Zona Industriale, Suharekë
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:mobilerialeandra@gmail.com">mobilerialeandra@gmail.com</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.09 6.09l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+38349435771">+383 49 435 771</a>
+          </li>
+        </ul>
+        <ul class="footer-hours" style="margin-top:16px">
+          <li><span>E Hënë — E Premte</span><span>08:00 — 17:00</span></li>
+          <li><span>E Shtunë</span><span>09:00 — 14:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>GM Creation &copy; <span id="viti">2026</span> &mdash; Të gjitha të drejtat e rezervuara</p>
+    </div>
+  </footer>
+
+  <button id="topBtn" aria-label="Kthehu në fillim">↑</button>
+
+  <script src="js/produktet-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

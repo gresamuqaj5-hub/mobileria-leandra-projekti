@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Na kontaktoni për ofertë dhe konsultim falas." />
+  <meta name="author" content="Mobileria Leandra" />
+  <title>Kontakti — Mobileria Leandra</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪑</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR (menyja kryesore) ================= -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Menyja kryesore">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">MOBILERIA LEANDRA</a>
+        <button class="hamburger" id="hamburger" aria-label="Hap menynë">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Ballina</a></li>
+          <li class="has-dropdown">
+            <a href="produktet.html" class="nav-link dropdown-toggle">Produktet <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="produktet.html">Të gjitha produktet</a></li>
+              <li><a href="kuzhinat.html">Kuzhinat</a></li>
+              <li><a href="dhomat-gjumit.html">Dhomat e gjumit</a></li>
+              <li><a href="dhoma-ndenjes.html">Dhoma ndenjes &amp; interier</a></li>
+            </ul>
+          </li>
+          <li><a href="projektet.html" class="nav-link">Projektet</a></li>
+          <li><a href="sherbimet.html" class="nav-link">Shërbimet</a></li>
+          <li><a href="rrethnesh.html" class="nav-link">Rreth nesh</a></li>
+          <li class="has-dropdown">
+            <a href="faq.html" class="nav-link dropdown-toggle">Më shumë <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="kalkulatori.html">Kalkulatori i çmimit</a></li>
+              <li><a href="faq.html">Pyetjet e shpeshta</a></li>
+              <li><a href="favoritet.html">Favoritet e mia</a></li>
+            </ul>
+          </li>
+          <li><a href="kontakti.html" class="nav-link">Kontakti</a></li>
+          <li><a href="dokumentacioni.html" class="nav-link nav-doc">Dokumentacioni</a></li>
+          <li><a href="favoritet.html" class="nav-link nav-fav" title="Favoritet" aria-label="Favoritet">♥<span class="fav-count">0</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero small">
+      <div class="page-hero-bg" style="background-image: url('img/ulese-gri.jpg')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="section-tag centered">Na gjeni</div>
+        <h1 class="page-hero-title">Kontakti</h1>
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Ballina</a></li>
+            <li aria-current="page">Kontakti</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <section class="kontakt-page">
+      <div class="container">
+        <div class="kontakt-page-grid">
+          <div class="kontakt-form-box">
+            <div class="section-tag">Na shkruani</div>
+            <h2 class="section-title">Kontaktoni këtu!</h2>
+            <div class="divider"></div>
+
+            <form id="contactForm" class="kontakt-form" novalidate>
+              <div class="kontakt-form-row">
+                <div class="form-group">
+                  <label for="name">Emri dhe mbiemri</label>
+                  <input type="text" id="name" name="name" placeholder="Shkruani emrin tuaj..." required autocomplete="name" />
+                  <span class="field-error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="email@shembull.com" required autocomplete="email" />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="number">Numri i telefonit</label>
+                  <input type="tel" id="number" name="number" placeholder="+383 4X XXX XXX" required autocomplete="tel" />
+                  <span class="field-error" id="numberError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="project">Projekti</label>
+                  <input type="text" id="project" name="project" list="projektetLista" placeholder="Kuzhina, Dhoma, Interiori..." required />
+                  <datalist id="projektetLista">
+                    <option value="Kuzhinë"></option>
+                    <option value="Dhomë gjumi"></option>
+                    <option value="Garderobë"></option>
+                    <option value="Dhomë ndenjeje"></option>
+                  </datalist>
+                  <span class="field-error" id="projectError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mesazhi juaj</label>
+                <textarea id="message" name="message" rows="6" maxlength="500" placeholder="Shkruani mesazhin tuaj këtu..." required></textarea>
+                <span id="numeruesi">0 / 500</span>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn-primary submit-btn">Dërgo mesazhin →</button>
+              <div id="formSuccess" role="status" style="display:none; margin-top:16px; padding:16px 20px; background:rgba(80,170,80,0.12); border:1px solid rgba(80,170,80,0.35); border-radius:8px; color:#8dce8d;"></div>
+            </form>
+          </div>
+
+          <div class="kontakt-map">
+            <iframe title="Harta e lokacionit" src="https://www.google.com/maps?q=Zona+Industriale+Suhareke&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="kontakt-info-grid">
+          <div class="kontakt-info reveal"><div class="ikona">⌂</div><h3>Adresa</h3><address>Zona Industriale<br>Suharekë, Kosovë</address></div>
+          <div class="kontakt-info reveal"><div class="ikona">☎</div><h3>Telefoni</h3><p><a href="tel:+38349435771">+383 49 435 771</a></p></div>
+          <div class="kontakt-info reveal"><div class="ikona">✉</div><h3>Email</h3><p><a href="mailto:mobilerialeandra@gmail.com">mobilerialeandra@gmail.com</a></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-new">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">MOBILERIA LEANDRA</span>
+        <p>Dizajnuar për jetën, ndërtuar për të zgjatur. Mobilje cilësore për çdo hapësirë jetese.</p>
+        <form class="newsletter-form" novalidate>
+          <label for="nl-kontakti" class="sr-only">Email për lajme</label>
+          <input type="email" id="nl-kontakti" class="fusha" placeholder="Email-i juaj për ofertat" />
+          <button type="submit">→</button>
+        </form>
+        <div class="footer-social" style="margin-top:18px">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="WhatsApp">wp</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Faqet</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="produktet.html">Produktet</a></li>
+          <li><a href="projektet.html">Projektet</a></li>
+          <li><a href="sherbimet.html">Shërbimet</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="dokumentacioni.html">Dokumentacioni</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ndihmë</h4>
+        <ul class="footer-links">
+          <li><a href="kalkulatori.html">Kalkulatori i çmimit</a></li>
+          <li><a href="faq.html">Pyetjet e shpeshta</a></li>
+          <li><a href="favoritet.html">Favoritet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakti</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Zona Industriale, Suharekë
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:mobilerialeandra@gmail.com">mobilerialeandra@gmail.com</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.09 6.09l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+38349435771">+383 49 435 771</a>
+          </li>
+        </ul>
+        <ul class="footer-hours" style="margin-top:16px">
+          <li><span>E Hënë — E Premte</span><span>08:00 — 17:00</span></li>
+          <li><span>E Shtunë</span><span>09:00 — 14:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>GM Creation &copy; <span id="viti">2026</span> &mdash; Të gjitha të drejtat e rezervuara</p>
+    </div>
+  </footer>
+
+  <button id="topBtn" aria-label="Kthehu në fillim">↑</button>
+
+  <script src="js/produktet-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
