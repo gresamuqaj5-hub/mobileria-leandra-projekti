@@ -15,7 +15,7 @@
 <body>
 
   <!-- ================= NAVBAR (menyja kryesore) ================= -->
-  <header>
+  <header id="header">
     <nav class="navbar" id="navbar" aria-label="Menyja kryesore">
       <div class="nav-container">
         <a href="index.html" class="nav-logo">MOBILERIA LEANDRA</a>
@@ -74,143 +74,104 @@
         <aside class="doc-toc">
           <h2>Përmbajtja</h2>
           <ol>
-            <li><a href="#info">Të dhënat e projektit</a></li>
-            <li><a href="#pershkrimi">Përshkrimi</a></li>
-            <li><a href="#struktura">Struktura e faqeve</a></li>
-            <li><a href="#teknologjite">Teknologjitë</a></li>
-            <li><a href="#html">Elementet HTML/HTML5</a></li>
-            <li><a href="#css">Elementet CSS/CSS3</a></li>
-            <li><a href="#js">Funksionet JavaScript</a></li>
-            <li><a href="#kontributi">Kontributi i anëtarëve</a></li>
-            <li><a href="#perfundimi">Përfundimi</a></li>
+            <li><a href="#tema">Tema dhe autorët</a></li>
+            <li><a href="#pershkrimi">Përshkrimi i projektit final</a></li>
+            <li><a href="#audienca">Përcaktimi i audiencës</a></li>
+            <li><a href="#veglat">Lista e veglave</a></li>
+            <li><a href="#plani">Plani gjithëpërfshirës</a></li>
+            <li><a href="#referencat">Referencat</a></li>
+            <li><a href="#kerkesat">Lista e pjesëve të kërkuara</a></li>
           </ol>
+          <a href="docs/Dokumentacioni.docx" class="btn-primary dok-shkarko" download>⬇ Shkarko në Word</a>
         </aside>
 
         <div>
-          <article class="doc-seksion" id="info">
-            <h2>1. Të dhënat e projektit</h2>
-            <div class="tabela-wrap">
-              <table class="tabela">
-                <tbody>
-                  <tr><th scope="row">Lënda</th><td>Hyrje në web gjuhë dhe teknologji</td></tr>
-                  <tr><th scope="row">Profesoresha</th><td>Prof. Dr. Zirije Hasani</td></tr>
-                  <tr><th scope="row">Tema</th><td>Web faqe për Mobileria Leandra</td></tr>
-                  <tr><th scope="row">Anëtari 1</th><td>[Emri Mbiemri]</td></tr>
-                  <tr><th scope="row">Anëtari 2</th><td>[Emri Mbiemri]</td></tr>
-                  <tr><th scope="row">Viti akademik</th><td>2025/2026</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </article>
+          <!-- Koka e dokumentit sipas shabllonit -->
+          <header class="doc-seksion dok-koka" id="tema">
+            <p class="dok-fakulteti">Fakulteti i Shkencave Kompjuterike</p>
+            <p><a href="http://www.uni-prizren.com" target="_blank" rel="noopener">Dizajn Softuer</a></p>
+            <p><a href="http://www.uni-prizren.com" target="_blank" rel="noopener">Universiteti i Prizrenit &quot;Ukshin Hoti&quot;, Prizren, Kosovë</a></p>
+            <h2 class="dok-tema-label">Tema e projektit:</h2>
+            <p class="dok-tema">"Web faqe për Mobileria Leandra"</p>
+            <p class="dok-autor"><em>Autorja: <strong>Egzona Berisha</strong> &nbsp; ID: 240307099</em></p>
+            <p class="dok-autor"><em>Autorja: <strong>Gresa Muqaj</strong> &nbsp; ID: 240307077</em></p>
+            <p class="dok-lenda">Lënda: Hyrje në web gjuhë dhe teknologji &middot; Profesoresha: Prof. Dr. Zirije Hasani</p>
+          </header>
 
           <article class="doc-seksion" id="pershkrimi">
-            <h2>2. Përshkrimi i projektit</h2>
-            <p>Projekti është një web faqe për biznesin <strong>Mobileria Leandra</strong> nga Suhareka, që prodhon kuzhina, dhoma gjumi dhe mobilje interieri me porosi. Faqja u mundëson vizitorëve të shohin katalogun e produkteve, projektet e realizuara, shërbimet, të llogarisin një çmim orientues, të ruajnë produktet e preferuara dhe të dërgojnë kërkesë për ofertë.</p>
-            <p>Web faqja përbëhet nga <mark>14 faqe</mark> të ndërlidhura, të gjitha të qasshme nga menyja kryesore e faqes së parë (Ballina).</p>
+            <h2>Përshkrimi i projektit final</h2>
+            <p>Projekti final është një web faqe për biznesin Mobileria Leandra nga Suhareka, i cili prodhon kuzhina, dhoma gjumi, garderoba dhe mobilje interieri me porosi. Qëllimi i faqes është të prezantojë produktet dhe projektet e realizuara, të shpjegojë shërbimet dhe t&#x27;u mundësojë klientëve të kontaktojnë biznesin dhe të kërkojnë ofertë.</p><p>Web faqja përbëhet nga 14 faqe të ndërlidhura me njëra-tjetrën. Të gjitha faqet janë të qasshme nga menyja kryesore e faqes së parë (Ballina). Menyja përmban: Ballina, Produktet (Kuzhinat, Dhomat e gjumit, Dhoma ndenjes), Projektet, Shërbimet, Rreth nesh, Më shumë (Kalkulatori, Pyetjet e shpeshta, Favoritet), Kontakti dhe Dokumentacioni.</p><p>Faqja është ndërtuar vetëm me HTML, HTML5, CSS, CSS3 dhe JavaScript, pa server. Ajo është responsive, pra përshtatet për kompjuter, tablet dhe telefon.</p>
           </article>
 
-          <article class="doc-seksion" id="struktura">
-            <h2>3. Struktura e faqeve</h2>
+          <article class="doc-seksion" id="audienca">
+            <h2>Përcaktimi i audiencës</h2>
+            <p>Shfrytëzuesit e kësaj web faqeje janë:</p>
+            <ul><li><strong>Familjet dhe individët</strong> — që po mobilojnë ose rinovojnë shtëpinë dhe kërkojnë kuzhinë, dhomë gjumi ose mobilje tjera me porosi.</li><li><strong>Çiftet e reja</strong> — që blejnë banesë të re dhe duan të shohin ide, stile dhe një çmim orientues para se të vendosin.</li><li><strong>Bizneset</strong> — (zyre, lokale, hotele) që kanë nevojë për mobilje sipas përmasave të tyre.</li><li><strong>Arkitektët dhe dizajnerët e interierit</strong> — që bashkëpunojnë me punëtorinë për projektet e klientëve të tyre.</li></ul>
+            <h3>Çka mund të bëjnë shfrytëzuesit në faqe:</h3>
+            <ul><li>të shfletojnë katalogun e produkteve, t&#x27;i kërkojnë, filtrojnë sipas kategorisë dhe t&#x27;i rendisin;</li><li>të shohin detajet e çdo produkti (materiali, ngjyra, veçoritë) dhe produkte të ngjashme;</li><li>të ruajnë produktet e preferuara te faqja Favoritet;</li><li>të shohin galerinë e projekteve, videon dhe mediat tjera;</li><li>të llogarisin një çmim orientues me kalkulatorin;</li><li>të lexojnë pyetjet e shpeshta dhe të kërkojnë në to;</li><li>të dërgojnë mesazh ose kërkesë për ofertë dhe të gjejnë lokacionin në hartë.</li></ul>
+          </article>
+
+          <article class="doc-seksion" id="veglat">
+            <h2>Lista e veglave</h2>
+            <h3>Veglat që më nevojiten janë:</h3>
+            <ul><li><strong>HTML / HTML5</strong> — gjuha për strukturën dhe përmbajtjen e faqeve: titujt, tekstet, fotot, linqet, tabelat, listat, format dhe elementet semantike (header, nav, main, section, article, footer), si dhe mediat (video, audio, iframe).</li><li><strong>CSS / CSS3</strong> — gjuha për dizajnin dhe paraqitjen: ngjyrat, fontet, hapësirat, Flexbox dhe Grid, efektet hover, tranzicionet, animacionet dhe dizajni responsive me media queries.</li><li><strong>JavaScript</strong> — gjuha programuese për interaktivitet: slider, katalog dinamik me kërkim dhe filtër, favoritet me localStorage, lightbox, kalkulatori dhe validimi i formularit.</li><li><strong>Visual Studio Code</strong> — editori i kodit ku janë shkruar fajllat HTML, CSS dhe JavaScript.</li><li><strong>Shfletuesi (Google Chrome)</strong> — për hapjen dhe testimin e faqes, si dhe Developer Tools për kontrollin e gabimeve.</li><li><strong>Git dhe GitHub</strong> — për ruajtjen e versioneve të kodit dhe bashkëpunimin mes dy anëtarëve të grupit.</li><li><strong>GitHub Pages</strong> — për publikimin e web faqes online, në mënyrë që të hapet nga çdo pajisje.</li><li><strong>Google Fonts dhe Google Maps</strong> — për fontet (Playfair Display, Jost) dhe hartën e lokacionit në faqen e kontaktit.</li></ul>
+          </article>
+
+          <article class="doc-seksion" id="plani">
+            <h2>Plani gjithëpërfshirës i projektit</h2>
+            <p>Projekti është realizuar në këto faza:</p>
+            <ol><li><strong>Analiza</strong> — përcaktimi i temës, i audiencës dhe i faqeve që duhet të ketë web faqja sipas kërkesave të projektit.</li><li><strong>Mbledhja e materialeve</strong> — fotot e produkteve dhe të projekteve, tekstet për biznesin, shërbimet dhe kontaktet.</li><li><strong>Struktura (HTML)</strong> — krijimi i 14 faqeve dhe i menysë së përbashkët, me header dhe footer në çdo faqe.</li><li><strong>Dizajni (CSS)</strong> — zgjedhja e ngjyrave dhe e fonteve, faqosja me Grid dhe Flexbox dhe përshtatja për telefon.</li><li><strong>Interaktiviteti (JavaScript)</strong> — slideri, katalogu, favoritet, galeria, kalkulatori dhe validimi i formularit.</li><li><strong>Testimi dhe publikimi</strong> — kontrolli i linqeve dhe i faqeve në shfletues, publikimi në GitHub Pages dhe plotësimi i dokumentacionit.</li></ol>
+            <h3>Ndarja e punës mes anëtarëve:</h3>
+            <ul><li><strong>Gresa Muqaj</strong> — Ballina, Produktet, Kuzhinat, Dhomat e gjumit, Dhoma ndenjes, Detajet e produktit, Favoritet; katalogu dinamik dhe favoritet në JavaScript.</li><li><strong>Egzona Berisha</strong> — Projektet (galeria dhe mediat), Shërbimet, Rreth nesh, Kalkulatori, Pyetjet e shpeshta, Kontakti, Dokumentacioni; validimi i formularit dhe kalkulatori.</li></ul>
+          </article>
+
+          <article class="doc-seksion" id="referencat">
+            <h2>Referencat</h2>
+            <h3>Burimet që i kemi shfrytëzuar për të ndërtuar këtë web faqe janë:</h3>
+            <ul><li>Materialet e ligjëratave dhe ushtrimeve të lëndës &quot;Hyrje në web gjuhë dhe teknologji&quot;</li><li>W3Schools — HTML, CSS dhe JavaScript: <a href="https://www.w3schools.com" target="_blank" rel="noopener">https://www.w3schools.com</a></li><li>MDN Web Docs (Mozilla): <a href="https://developer.mozilla.org" target="_blank" rel="noopener">https://developer.mozilla.org</a></li><li>Google Fonts: <a href="https://fonts.google.com" target="_blank" rel="noopener">https://fonts.google.com</a></li><li>Google Maps (harta e lokacionit): <a href="https://www.google.com/maps" target="_blank" rel="noopener">https://www.google.com/maps</a></li><li>YouTube — &quot;How to Build Kitchen Cabinets (In Detail)&quot;: <a href="https://www.youtube.com/watch?v=AzRdAXo2xpM" target="_blank" rel="noopener">https://www.youtube.com/watch?v=AzRdAXo2xpM</a></li><li>GitHub Pages — dokumentacioni zyrtar: <a href="https://docs.github.com/pages" target="_blank" rel="noopener">https://docs.github.com/pages</a></li><li>Fotot e produkteve dhe projekteve: arkivi i Mobileria Leandra</li></ul>
+          </article>
+
+          <article class="doc-seksion" id="kerkesat">
+            <h2>Lista e pjesëve të kërkuara</h2>
+            <p><strong><em><u>UDHËZIM:</u></em></strong> Për çdo kërkesë të projektit në listën e mëposhtme është shkruar adresa (URL-ja) ku gjendet ai element. Çdo link hapet në faqe tjetër (_blank).</p>
             <div class="tabela-wrap">
-              <table class="tabela">
-                <thead><tr><th>#</th><th>Fajlli</th><th>Faqja</th><th>Përmbajtja kryesore</th></tr></thead>
+              <table class="tabela dok-tabela">
+                <caption>Web faqja online: <a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/" target="_blank" rel="noopener">https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/</a></caption>
+                <thead><tr><th scope="col">Kërkesat</th><th scope="col">URL-ja e vendndodhjes</th></tr></thead>
                 <tbody>
-                <tr><td>1</td><td><a href="index.html"><code>index.html</code></a></td><td>Ballina</td><td>Slider me foto, kategoritë, statistika me numërues, produktet e reja, dëshmitë</td></tr>
-                <tr><td>2</td><td><a href="produktet.html"><code>produktet.html</code></a></td><td>Produktet</td><td>Katalogu me kërkim, filtër sipas kategorisë, renditje dhe checkbox</td></tr>
-                <tr><td>3</td><td><a href="kuzhinat.html"><code>kuzhinat.html</code></a></td><td>Kuzhinat</td><td>Produktet e kategorisë Kuzhina</td></tr>
-                <tr><td>4</td><td><a href="dhomat-gjumit.html"><code>dhomat-gjumit.html</code></a></td><td>Dhomat e gjumit</td><td>Produktet e kategorisë Dhoma gjumi</td></tr>
-                <tr><td>5</td><td><a href="dhoma-ndenjes.html"><code>dhoma-ndenjes.html</code></a></td><td>Dhoma ndenjes</td><td>Produktet e kategorisë Dhoma ndenjes &amp; interier</td></tr>
-                <tr><td>6</td><td><a href="produkti.html"><code>produkti.html</code></a></td><td>Detajet e produktit</td><td>Faqe dinamike: lexon <code>?id=</code> nga URL dhe shfaq produktin</td></tr>
-                <tr><td>7</td><td><a href="projektet.html"><code>projektet.html</code></a></td><td>Projektet</td><td>Galeri me filtër dhe lightbox (tastiera: ←, →, Esc)</td></tr>
-                <tr><td>8</td><td><a href="sherbimet.html"><code>sherbimet.html</code></a></td><td>Shërbimet</td><td>Tabs, tabelë krahasimi, timeline i procesit</td></tr>
-                <tr><td>9</td><td><a href="rrethnesh.html"><code>rrethnesh.html</code></a></td><td>Rreth nesh</td><td>Historia, vlerat, statistika, ekipi</td></tr>
-                <tr><td>10</td><td><a href="kalkulatori.html"><code>kalkulatori.html</code></a></td><td>Kalkulatori</td><td>Formular me select, radio, range, checkbox, output dhe progress</td></tr>
-                <tr><td>11</td><td><a href="faq.html"><code>faq.html</code></a></td><td>Pyetjet e shpeshta</td><td>Accordion me &lt;details&gt; dhe kërkim live</td></tr>
-                <tr><td>12</td><td><a href="favoritet.html"><code>favoritet.html</code></a></td><td>Favoritet</td><td>Lista e favoriteve të ruajtura me localStorage</td></tr>
-                <tr><td>13</td><td><a href="kontakti.html"><code>kontakti.html</code></a></td><td>Kontakti</td><td>Formular me validim në JavaScript, datalist, hartë (iframe)</td></tr>
-                <tr><td>14</td><td><a href="dokumentacioni.html"><code>dokumentacioni.html</code></a></td><td>Dokumentacioni</td><td>Dokumentacioni i projektit</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <h3>Struktura e dosjeve</h3>
-            <ul>
-              <li><code>/</code> — 14 fajllat HTML</li>
-              <li><code>css/style.css</code> — të gjitha stilet</li>
-              <li><code>js/produktet-data.js</code> — të dhënat e produkteve (array me objekte)</li>
-              <li><code>js/main.js</code> — gjithë logjika e JavaScript</li>
-              <li><code>img/</code> — fotot</li>
-            </ul>
-          </article>
-
-          <article class="doc-seksion" id="teknologjite">
-            <h2>4. Teknologjitë e përdorura</h2>
-            <div class="doc-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript (ES6)</span><span>Google Fonts</span><span>Google Maps (iframe)</span><span>localStorage</span></div>
-          </article>
-
-          <article class="doc-seksion" id="html">
-            <h2>5. Elementet HTML / HTML5</h2>
-            <div class="doc-tags">
-              <span>&lt;header&gt;</span><span>&lt;nav&gt;</span><span>&lt;main&gt;</span><span>&lt;section&gt;</span><span>&lt;article&gt;</span><span>&lt;aside&gt;</span><span>&lt;footer&gt;</span>
-              <span>&lt;figure&gt;</span><span>&lt;figcaption&gt;</span><span>&lt;details&gt;</span><span>&lt;summary&gt;</span><span>&lt;table&gt;</span><span>&lt;caption&gt;</span><span>&lt;thead&gt;/&lt;tbody&gt;</span>
-              <span>&lt;form&gt;</span><span>&lt;fieldset&gt;</span><span>&lt;legend&gt;</span><span>&lt;select&gt;</span><span>&lt;datalist&gt;</span><span>&lt;textarea&gt;</span><span>&lt;output&gt;</span><span>&lt;progress&gt;</span>
-              <span>input: text, email, tel, search, range, radio, checkbox</span><span>&lt;iframe&gt;</span><span>&lt;svg&gt;</span><span>&lt;address&gt;</span><span>&lt;blockquote&gt;</span><span>&lt;cite&gt;</span>
-              <span>&lt;time&gt;</span><span>&lt;mark&gt;</span><span>&lt;dl&gt;/&lt;dt&gt;/&lt;dd&gt;</span><span>&lt;ol&gt;/&lt;ul&gt;</span><span>atributet data-*</span><span>atributet aria-*</span>
-            </div>
-          </article>
-
-          <article class="doc-seksion" id="css">
-            <h2>6. Elementet CSS / CSS3</h2>
-            <ul>
-              <li>Variabla CSS (<code>:root</code>, <code>var()</code>) për ngjyrat dhe fontet</li>
-              <li>Flexbox dhe CSS Grid për faqosje (<code>grid-template-columns</code>, <code>grid-row: span 2</code>)</li>
-              <li>Dizajn responsive me <code>@media</code> (1100px, 992px, 640px) dhe menu hamburger</li>
-              <li>Tranzicione, <code>transform</code>, <code>@keyframes</code> dhe animacione gjatë scroll</li>
-              <li>Pseudo-elemente <code>::before</code>/<code>::after</code>, pseudo-klasa <code>:hover</code>, <code>:nth-child</code>, <code>:checked</code>, <code>:focus-within</code></li>
-              <li><code>linear-gradient</code>, <code>box-shadow</code>, <code>backdrop-filter</code>, <code>position: sticky</code>, <code>clamp()</code></li>
-              <li>Menu dropdown vetëm me CSS (hover/focus)</li>
-            </ul>
-          </article>
-
-          <article class="doc-seksion" id="js">
-            <h2>7. Funksionet JavaScript</h2>
-            <ul>
-              <li><strong>Slider</strong> automatik në ballinë me shigjeta dhe pika</li>
-              <li><strong>Katalogu dinamik</strong>: produktet gjenerohen nga një array; kërkim, filtrim, renditje (<code>filter</code>, <code>sort</code>, <code>map</code>)</li>
-              <li><strong>Faqja e produktit</strong> lexon parametrin <code>?id=</code> me <code>URLSearchParams</code></li>
-              <li><strong>Favoritet</strong> ruhen me <code>localStorage</code> dhe numri shfaqet në meny</li>
-              <li><strong>Lightbox</strong> për galerinë me kontroll nga tastiera</li>
-              <li><strong>Numërues</strong> të animuar me <code>IntersectionObserver</code> dhe <code>requestAnimationFrame</code></li>
-              <li><strong>Tabs</strong>, <strong>accordion FAQ</strong> me kërkim live, <strong>slider i dëshmive</strong></li>
-              <li><strong>Kalkulatori i çmimit</strong> që llogarit menjëherë gjatë ndryshimit të fushave</li>
-              <li><strong>Validimi i formularit</strong> me shprehje të rregullta (RegEx) dhe njoftime</li>
-              <li>Menu hamburger, butoni "kthehu lart", njoftime (toast), <code>confirm()</code></li>
-            </ul>
-          </article>
-
-          <article class="doc-seksion" id="kontributi">
-            <h2>8. Kontributi i anëtarëve</h2>
-            <div class="tabela-wrap">
-              <table class="tabela">
-                <thead><tr><th>Anëtari</th><th>Faqet</th><th>Pjesët e tjera</th></tr></thead>
-                <tbody>
-                  <tr><td>[Anëtari 1]</td><td>Ballina, Produktet, Kategoritë, Detajet e produktit, Favoritet, Kalkulatori, Dokumentacioni</td><td>Katalogu dinamik, favoritet, kalkulatori</td></tr>
-                  <tr><td>[Anëtari 2]</td><td>Projektet, Shërbimet, Rreth nesh, FAQ, Kontakti</td><td>Galeria me lightbox, tabs, validimi i formularit</td></tr>
+                  <tr><th scope="row">HTML 5</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html" target="_blank" rel="noopener">index.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/produktet.html" target="_blank" rel="noopener">produktet.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/kalkulatori.html" target="_blank" rel="noopener">kalkulatori.html</a></td></tr>
+                  <tr><th scope="row">Background Color/Image</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html" target="_blank" rel="noopener">index.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/produktet.html" target="_blank" rel="noopener">produktet.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/css/style.css" target="_blank" rel="noopener">css/style.css</a></td></tr>
+                  <tr><th scope="row">Përdorimin e tabelave</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/sherbimet.html#paketat" target="_blank" rel="noopener">sherbimet.html#paketat</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/dokumentacioni.html#kerkesat" target="_blank" rel="noopener">dokumentacioni.html#kerkesat</a></td></tr>
+                  <tr><th scope="row">Korniza për ndarjen e faqes</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/kontakti.html" target="_blank" rel="noopener">kontakti.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#youtube" target="_blank" rel="noopener">projektet.html#youtube</a></td></tr>
+                  <tr><th scope="row">Ordered or Unordered List</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/sherbimet.html" target="_blank" rel="noopener">sherbimet.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/produkti.html?id=1" target="_blank" rel="noopener">produkti.html?id=1</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/dokumentacioni.html" target="_blank" rel="noopener">dokumentacioni.html</a></td></tr>
+                  <tr><th scope="row">CSS</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/css/style.css" target="_blank" rel="noopener">css/style.css</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html" target="_blank" rel="noopener">index.html</a></td></tr>
+                  <tr><th scope="row">JavaScript</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/js/main.js" target="_blank" rel="noopener">js/main.js</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/produktet.html" target="_blank" rel="noopener">produktet.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/kalkulatori.html" target="_blank" rel="noopener">kalkulatori.html</a></td></tr>
+                  <tr><th scope="row">Shembull i komentimit të mirë të dokumentit</th><td><a href="https://github.com/gresamuqaj5-hub/mobileria-leandra-projekti/blob/main/js/main.js" target="_blank" rel="noopener">js/main.js</a><br><a href="https://github.com/gresamuqaj5-hub/mobileria-leandra-projekti/blob/main/css/style.css" target="_blank" rel="noopener">css/style.css</a></td></tr>
+                  <tr><th scope="row">Përdorimi i linqeve</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html#header" target="_blank" rel="noopener">index.html#header</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html#footer" target="_blank" rel="noopener">index.html#footer</a></td></tr>
+                  <tr><th scope="row">Linqet përbrenda faqes</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#media" target="_blank" rel="noopener">projektet.html#media</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/dokumentacioni.html#kerkesat" target="_blank" rel="noopener">dokumentacioni.html#kerkesat</a></td></tr>
+                  <tr><th scope="row">Tabelat në CSS</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/sherbimet.html#paketat" target="_blank" rel="noopener">sherbimet.html#paketat</a></td></tr>
+                  <tr><th scope="row">Header</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html#header" target="_blank" rel="noopener">index.html#header</a></td></tr>
+                  <tr><th scope="row">Footer</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html#footer" target="_blank" rel="noopener">index.html#footer</a></td></tr>
+                  <tr><th scope="row">Ndërrimi i madhësisë së imazhit</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html" target="_blank" rel="noopener">projektet.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/produkti.html?id=1" target="_blank" rel="noopener">produkti.html?id=1</a></td></tr>
+                  <tr><th scope="row">HTML Media<br>HTML Video<br>HTML Audio<br>HTML Plug-ins<br>HTML YouTube</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#media" target="_blank" rel="noopener">projektet.html#media</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#video" target="_blank" rel="noopener">projektet.html#video</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#audio" target="_blank" rel="noopener">projektet.html#audio</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#plugin" target="_blank" rel="noopener">projektet.html#plugin</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/projektet.html#youtube" target="_blank" rel="noopener">projektet.html#youtube</a></td></tr>
+                  <tr><th scope="row">Krijimi i formave me HTML</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/kontakti.html" target="_blank" rel="noopener">kontakti.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/kalkulatori.html" target="_blank" rel="noopener">kalkulatori.html</a></td></tr>
+                  <tr><th scope="row">CSS 3</th><td><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/index.html" target="_blank" rel="noopener">index.html</a><br><a href="https://gresamuqaj5-hub.github.io/mobileria-leandra-projekti/css/style.css" target="_blank" rel="noopener">css/style.css</a></td></tr>
                 </tbody>
               </table>
             </div>
           </article>
 
-          <article class="doc-seksion" id="perfundimi">
-            <h2>9. Përfundimi</h2>
-            <p>Përmes këtij projekti kemi zbatuar njohuritë për HTML5, CSS3 dhe JavaScript për të ndërtuar një web faqe të plotë, responsive dhe interaktive, e cila mund të përdoret nga një biznes real për prezantimin e produkteve dhe komunikimin me klientët.</p>
-          </article>
+          <footer class="doc-seksion dok-fund">
+            <p>&copy; Fakulteti i Shkencave Kompjuterike</p>
+            <p>Hyrje në web gjuhë dhe teknologji</p>
+          </footer>
         </div>
       </div>
     </section>
   </main>
 
   <!-- ================= FOOTER ================= -->
-  <footer class="footer-new">
+  <footer class="footer-new" id="footer">
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="footer-logo">MOBILERIA LEANDRA</span>

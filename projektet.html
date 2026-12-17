@@ -15,7 +15,7 @@
 <body>
 
   <!-- ================= NAVBAR (menyja kryesore) ================= -->
-  <header>
+  <header id="header">
     <nav class="navbar" id="navbar" aria-label="Menyja kryesore">
       <div class="nav-container">
         <a href="index.html" class="nav-logo">MOBILERIA LEANDRA</a>
@@ -128,9 +128,60 @@
             <figcaption><small>Interier</small>Tavolinë ngrënieje</figcaption>
           </figure>
         </div>
+        <p class="hyrje" style="margin-top:40px">Shikoni edhe <a href="#media" class="pr-link">videon dhe mediat tona ↓</a></p>
       </div>
     </section>
 
+    <!-- ================= HTML MEDIA: VIDEO, AUDIO, PLUG-INS, YOUTUBE ================= -->
+    <section class="seksion alt" id="media">
+      <div class="container">
+        <div class="section-tag centered">Media</div>
+        <h2 class="section-title centered">Video dhe media</h2>
+        <div class="divider centered"></div>
+
+        <div class="media-grid">
+          <!-- HTML5 Video -->
+          <article class="media-kartele" id="video">
+            <h3>Video: projektet tona</h3>
+            <video controls preload="metadata" poster="media/prezantimi-poster.jpg" width="1280" height="720">
+              <source src="media/prezantimi.mp4" type="video/mp4" />
+              Shfletuesi juaj nuk e mbështet elementin video.
+            </video>
+            <p>Prezantim i shkurtër me disa nga punët tona.</p>
+          </article>
+
+          <!-- YouTube (iframe) -->
+          <article class="media-kartele" id="youtube">
+            <h3>YouTube: si ndërtohen kuzhinat</h3>
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/AzRdAXo2xpM" title="How to Build Kitchen Cabinets (In Detail)" loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p>Video edukative në YouTube për procesin e ndërtimit të dollapëve të kuzhinës.</p>
+          </article>
+
+          <!-- HTML5 Audio -->
+          <article class="media-kartele" id="audio">
+            <h3>Audio: muzikë relaksuese</h3>
+            <audio controls preload="none">
+              <source src="media/muzika.mp3" type="audio/mpeg" />
+              Shfletuesi juaj nuk e mbështet elementin audio.
+            </audio>
+            <p>Një melodi e qetë sfondi gjatë shfletimit të galerisë.</p>
+          </article>
+
+          <!-- HTML Plug-ins: object dhe embed -->
+          <article class="media-kartele" id="plugin">
+            <h3>Plug-in: logoja (object / embed)</h3>
+            <div class="plugin-row">
+              <object data="media/logo.svg" type="image/svg+xml" width="120" height="120" aria-label="Logoja e Mobileria Leandra">Logoja</object>
+              <embed src="media/logo.svg" type="image/svg+xml" width="80" height="80" title="Logoja e vogël" />
+            </div>
+            <p>Logoja e ngarkuar me elementet <code>&lt;object&gt;</code> dhe <code>&lt;embed&gt;</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
     <section class="cta-banner">
       <div class="cta-banner-bg" style="background-image: url('img/kuzhina-antracit.jpg')"></div>
       <div class="cta-banner-overlay"></div>
@@ -143,7 +194,7 @@
   </main>
 
   <!-- ================= FOOTER ================= -->
-  <footer class="footer-new">
+  <footer class="footer-new" id="footer">
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="footer-logo">MOBILERIA LEANDRA</span>

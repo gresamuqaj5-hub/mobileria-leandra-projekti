@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- Logo i thjeshtë i Mobileria Leandra (përdoret si shembull plug-in me <object> dhe <embed>) -->
+  <defs>
+    <linearGradient id="ar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2b86a"/>
+      <stop offset="1" stop-color="#8b5e3c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="#1a1007" stroke="url(#ar)" stroke-width="6"/>
+  <text x="120" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="78" fill="url(#ar)">ML</text>
+  <text x="120" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#d4bfa8">LEANDRA</text>
+</svg>
