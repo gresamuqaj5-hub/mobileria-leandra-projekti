@@ -58,7 +58,7 @@ css/style.css                       të gjitha stilet
 js/produktet-data.js                të dhënat e produkteve
 js/main.js                          gjithë JavaScript-i
 img/                                fotot
-media/                              video, audio dhe logoja (SVG)
+media/                              video, audio, katalogu PDF dhe plani SVG (plug-in)
 docs/Dokumentacioni.docx            dokumentacioni në Word
 ```
 

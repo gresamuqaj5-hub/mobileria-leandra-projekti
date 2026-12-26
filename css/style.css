@@ -1875,3 +1875,12 @@ mark { background: rgba(201,150,62,0.3); color: var(--white); padding: 0 4px; bo
 .plugin-row { flex-wrap: wrap; }
 .plugin-row object { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) { .disku { animation: none; } }
+
+/* ---------- PLUG-IN: PLANI (embed) DHE KATALOGU PDF (object) ---------- */
+#plani embed { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: var(--radius); }
+.media-pdf { background: #f5ede0; }
+.media-pdf object { display: block; width: 100%; height: 560px; }
+.pdf-rezerve { padding: 40px 24px; text-align: center; color: var(--brown-dark); }
+.pdf-rezerve a { color: var(--brown-accent); font-weight: 600; text-decoration: underline; }
+#plugin { margin-top: 64px; margin-bottom: 0; }
+@media (max-width: 992px) { .media-pdf object { height: 440px; } }

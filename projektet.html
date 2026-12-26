@@ -189,17 +189,29 @@
             </div>
           </article>
 
-          <!-- HTML Plug-ins: object dhe embed -->
-          <article class="media-kartele" id="plugin">
-            <span class="media-etiketa">Plug-in</span>
-            <h3>Logoja jonë</h3>
-            <div class="plugin-row">
-              <object data="media/logo.svg" type="image/svg+xml" width="208" height="88" aria-label="Logoja e Mobileria Leandra">Logoja</object>
-              <embed src="media/logo.svg" type="image/svg+xml" width="130" height="55" title="Logoja e vogël" />
-            </div>
-            <p>E ngarkuar me elementet <code>&lt;object&gt;</code> dhe <code>&lt;embed&gt;</code>.</p>
+          <!-- HTML Plug-in me <embed>: plani teknik i kuzhinës (SVG) -->
+          <article class="media-kartele" id="plani">
+            <span class="media-etiketa">Plug-in · embed</span>
+            <h3>Plani teknik i kuzhinës</h3>
+            <embed src="media/plani-kuzhines.svg" type="image/svg+xml" width="400" height="300" title="Plani teknik i një kuzhine në formë L" />
+            <p>Kështu duket plani që e përgatisim pas matjeve, para dizajnit 3D.</p>
           </article>
         </div>
+
+        <!-- HTML Plug-in me <object>: katalogu PDF -->
+        <article class="media-rresht i-kthyer" id="plugin">
+          <div class="media-ekrani media-pdf">
+            <object data="media/katalogu.pdf" type="application/pdf" width="100%" height="560" aria-label="Katalogu i produkteve në PDF">
+              <p class="pdf-rezerve">Shfletuesi juaj nuk e shfaq PDF-në këtu. <a href="media/katalogu.pdf" download>Shkarkoni katalogun (PDF)</a>.</p>
+            </object>
+          </div>
+          <div class="media-teksti">
+            <span class="media-etiketa">Plug-in · object</span>
+            <h3>Katalogu ynë në PDF</h3>
+            <p>Të gjitha produktet në një vend: foto, materiali, ngjyra dhe veçoritë e secilit. Mund ta shfletoni këtu ose ta shkarkoni.</p>
+            <a href="media/katalogu.pdf" class="btn-primary" download>Shkarko katalogun</a>
+          </div>
+        </article>
       </div>
     </section>
     <section class="cta-banner">
