@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initKontakti();
   initNewsletter();
   initTopBtn();
+  initMedia();
   perditesoNumrinEFavoriteve();
   const viti = document.getElementById('viti');
   if (viti) viti.textContent = new Date().getFullYear();
@@ -666,4 +667,23 @@ function initTopBtn() {
     btn.style.display = window.scrollY > 300 ? 'block' : 'none';
   });
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+}
+
+/* ================= MEDIA TE PROJEKTET ================= */
+function initMedia() {
+  const mediat = document.querySelectorAll('#media video, #media audio');
+  if (!mediat.length) return;
+
+  // Kur niset njëra (video ose audio), ndalen të tjerat
+  mediat.forEach(m => m.addEventListener('play', () => {
+    mediat.forEach(tjeter => { if (tjeter !== m) tjeter.pause(); });
+  }));
+
+  // Disku rrotullohet vetëm sa luan muzika
+  const muzika = document.getElementById('muzika');
+  const disku = document.getElementById('disku');
+  if (muzika && disku) {
+    muzika.addEventListener('play', () => disku.classList.add('luan'));
+    ['pause', 'ended'].forEach(ng => muzika.addEventListener(ng, () => disku.classList.remove('luan')));
+  }
 }

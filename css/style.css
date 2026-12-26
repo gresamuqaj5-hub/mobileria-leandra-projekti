@@ -1770,7 +1770,6 @@ mark { background: rgba(201,150,62,0.3); color: var(--white); padding: 0 4px; bo
 @media (max-width: 1250px) and (min-width: 1101px) { .nav-links { gap: 14px; } .nav-link { font-size: 0.72rem; letter-spacing: 0.06em; } }
 
 /* ---------- HTML MEDIA (video, audio, YouTube, plug-in) ---------- */
-.media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .media-kartele { background: var(--card-bg); border-radius: var(--radius-lg); padding: 24px; border: 1px solid rgba(201,150,62,0.15); scroll-margin-top: 90px; }
 .media-kartele h3 { font-family: var(--font-display); color: var(--white); margin-bottom: 14px; }
 .media-kartele p { color: var(--text-light); font-size: 0.9rem; margin-top: 12px; }
@@ -1781,7 +1780,6 @@ mark { background: rgba(201,150,62,0.3); color: var(--white); padding: 0 4px; bo
 .plugin-row { display: flex; align-items: center; gap: 24px; }
 .media-kartele code { background: rgba(201,150,62,0.12); color: var(--gold-light); padding: 2px 6px; border-radius: 5px; }
 #media, #paketat { scroll-margin-top: 70px; }
-@media (max-width: 992px) { .media-grid { grid-template-columns: 1fr; } }
 
 /* ---------- DOKUMENTACIONI SIPAS SHABLLONIT ---------- */
 .dok-koka { text-align: center; border-top: 4px solid var(--gold); }
@@ -1826,3 +1824,54 @@ mark { background: rgba(201,150,62,0.3); color: var(--white); padding: 0 4px; bo
 }
 .nav-logo:hover .logo-emri { background-position: right center; }
 @media (max-width: 1100px) { .logo-emri { font-size: 1.6rem; } }
+
+/* ---------- MEDIA TE PROJEKTET (dizajni i ri) ---------- */
+.media-rresht {
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center;
+  margin-bottom: 64px; scroll-margin-top: 90px;
+}
+.media-rresht.i-kthyer { grid-template-columns: 1fr 1.5fr; }
+.media-rresht.i-kthyer .media-ekrani { order: 2; }          /* videoja djathtas, teksti majtas */
+.media-ekrani {
+  border-radius: var(--radius-lg); overflow: hidden; background: #000;
+  border: 1px solid rgba(201,150,62,0.25); box-shadow: var(--shadow);
+}
+.media-ekrani video { width: 100%; height: auto; display: block; }
+.media-ekrani .video-wrap { border-radius: 0; }
+.media-etiketa {
+  display: inline-block; margin-bottom: 14px; padding: 4px 14px;
+  font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); border: 1px solid rgba(201,150,62,0.4); border-radius: 20px;
+}
+.media-teksti h3 { font-family: var(--font-display); font-size: clamp(1.5rem, 2.6vw, 2.1rem); color: var(--white); line-height: 1.25; margin-bottom: 12px; }
+.media-teksti p { color: var(--text-light); margin-bottom: 18px; }
+.media-lista { list-style: none; }
+.media-lista li { position: relative; padding: 4px 0 4px 24px; color: var(--text-light); }
+.media-lista li::before { content: '◆'; position: absolute; left: 0; top: 7px; font-size: 0.7rem; color: var(--gold); }
+
+.media-poshte { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
+.media-poshte .media-kartele h3 { font-size: 1.25rem; margin-bottom: 12px; }
+.media-audio { display: flex; align-items: center; gap: 26px; }
+.media-audio-info { flex: 1; min-width: 0; }
+.disku {
+  width: 104px; height: 104px; flex-shrink: 0; border-radius: 50%;
+  background: repeating-radial-gradient(circle, #141414 0 2px, #242424 2px 4px);
+  border: 3px solid var(--gold); box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+  display: grid; place-items: center;
+  animation: rrotullo 4s linear infinite; animation-play-state: paused;
+}
+.disku span { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-light), var(--brown-accent)); }
+.disku.luan { animation-play-state: running; }       /* JS e shton klasën kur luan muzika */
+@keyframes rrotullo { to { transform: rotate(360deg); } }
+
+@media (max-width: 992px) {
+  .media-rresht, .media-rresht.i-kthyer, .media-poshte { grid-template-columns: 1fr; gap: 24px; }
+  .media-rresht.i-kthyer .media-ekrani { order: 0; }
+}
+@media (max-width: 480px) {
+  .media-audio { flex-direction: column; align-items: flex-start; }
+  .media-audio-info { width: 100%; }
+}
+.plugin-row { flex-wrap: wrap; }
+.plugin-row object { max-width: 100%; }
+@media (prefers-reduced-motion: reduce) { .disku { animation: none; } }

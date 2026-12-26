@@ -139,45 +139,65 @@
         <h2 class="section-title centered">Video dhe media</h2>
         <div class="divider centered"></div>
 
-        <div class="media-grid">
-          <!-- HTML5 Video -->
-          <article class="media-kartele" id="video">
-            <h3>Video: projektet tona</h3>
+        <!-- HTML5 Video: videoja kryesore, e madhe -->
+        <article class="media-rresht" id="video">
+          <div class="media-ekrani">
             <video controls preload="metadata" poster="media/prezantimi-poster.jpg" width="1280" height="720">
               <source src="media/prezantimi.mp4" type="video/mp4" />
               Shfletuesi juaj nuk e mbështet elementin video.
             </video>
-            <p>Prezantim i shkurtër me disa nga punët tona.</p>
-          </article>
+          </div>
+          <div class="media-teksti">
+            <span class="media-etiketa">Video</span>
+            <h3>Nga plani te montimi</h3>
+            <p>Një vështrim i shkurtër në punët tona: kuzhina, dhoma gjumi dhe interiere të përfunduara në Suharekë dhe në gjithë Kosovën.</p>
+            <ul class="media-lista">
+              <li>Kuzhina me ndriçim LED</li>
+              <li>Garderoba me porosi</li>
+              <li>Montim i pastër dhe i shpejtë</li>
+            </ul>
+          </div>
+        </article>
 
-          <!-- YouTube (iframe) -->
-          <article class="media-kartele" id="youtube">
-            <h3>YouTube: si ndërtohen kuzhinat</h3>
+        <!-- YouTube (iframe): teksti majtas, videoja djathtas -->
+        <article class="media-rresht i-kthyer" id="youtube">
+          <div class="media-ekrani">
             <div class="video-wrap">
               <iframe src="https://www.youtube-nocookie.com/embed/AzRdAXo2xpM" title="How to Build Kitchen Cabinets (In Detail)" loading="lazy"
                 allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
-            <p>Video edukative në YouTube për procesin e ndërtimit të dollapëve të kuzhinës.</p>
-          </article>
+          </div>
+          <div class="media-teksti">
+            <span class="media-etiketa">YouTube</span>
+            <h3>Si ndërtohen dollapët e kuzhinës</h3>
+            <p>Video edukative që tregon hap pas hapi prerjen, montimin dhe vendosjen e dollapëve. Kështu punojmë edhe ne në punëtorinë tonë.</p>
+            <a href="sherbimet.html" class="pr-link">Shiko shërbimet tona →</a>
+          </div>
+        </article>
 
-          <!-- HTML5 Audio -->
-          <article class="media-kartele" id="audio">
-            <h3>Audio: muzikë relaksuese</h3>
-            <audio controls preload="none">
-              <source src="media/muzika.mp3" type="audio/mpeg" />
-              Shfletuesi juaj nuk e mbështet elementin audio.
-            </audio>
-            <p>Një melodi e qetë sfondi gjatë shfletimit të galerisë.</p>
+        <div class="media-poshte">
+          <!-- HTML5 Audio: disku rrotullohet kur luan muzika -->
+          <article class="media-kartele media-audio" id="audio">
+            <div class="disku" id="disku" aria-hidden="true"><span></span></div>
+            <div class="media-audio-info">
+              <span class="media-etiketa">Audio</span>
+              <h3>Muzikë relaksuese</h3>
+              <audio controls preload="none" id="muzika">
+                <source src="media/muzika.mp3" type="audio/mpeg" />
+                Shfletuesi juaj nuk e mbështet elementin audio.
+              </audio>
+            </div>
           </article>
 
           <!-- HTML Plug-ins: object dhe embed -->
           <article class="media-kartele" id="plugin">
-            <h3>Plug-in: logoja (object / embed)</h3>
+            <span class="media-etiketa">Plug-in</span>
+            <h3>Logoja jonë</h3>
             <div class="plugin-row">
               <object data="media/logo.svg" type="image/svg+xml" width="208" height="88" aria-label="Logoja e Mobileria Leandra">Logoja</object>
               <embed src="media/logo.svg" type="image/svg+xml" width="130" height="55" title="Logoja e vogël" />
             </div>
-            <p>Logoja e ngarkuar me elementet <code>&lt;object&gt;</code> dhe <code>&lt;embed&gt;</code>.</p>
+            <p>E ngarkuar me elementet <code>&lt;object&gt;</code> dhe <code>&lt;embed&gt;</code>.</p>
           </article>
         </div>
       </div>
